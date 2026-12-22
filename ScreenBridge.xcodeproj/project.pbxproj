@@ -1,0 +1,407 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000019 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001C /* LICENSE */; };
+		A10000000000000000000015 /* RememberedPair.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* RememberedPair.swift */; };
+		A10000000000000000000014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* Assets.xcassets */; };
+		A10000000000000000000012 /* Pairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* Pairing.swift */; };
+		A10000000000000000000013 /* RemoteInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* RemoteInput.swift */; };
+		A10000000000000000000018 /* RemoteCursor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* RemoteCursor.swift */; };
+		A10000000000000000000001 /* ScreenBridgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* ScreenBridgeApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* ContentView.swift */; };
+		A10000000000000000000003 /* AppMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* AppMode.swift */; };
+		A10000000000000000000004 /* DisplayScalingMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* DisplayScalingMode.swift */; };
+		A10000000000000000000005 /* CaptureDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* CaptureDisplay.swift */; };
+		A10000000000000000000006 /* ScreenCaptureController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* ScreenCaptureController.swift */; };
+		A10000000000000000000007 /* SampleBufferRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* SampleBufferRenderer.swift */; };
+		A10000000000000000000016 /* PictureProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* PictureProcessor.swift */; };
+		A10000000000000000000008 /* SampleBufferDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* SampleBufferDisplayView.swift */; };
+		A10000000000000000000009 /* DisplayWindowPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* DisplayWindowPresenter.swift */; };
+		A10000000000000000000010 /* ReceiverPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* ReceiverPreviewView.swift */; };
+		A10000000000000000000017 /* ViewerWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* ViewerWorkspace.swift */; };
+		A10000000000000000000011 /* DiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* DiscoveryService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A2000000000000000000001C /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		A2000000000000000000001D /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		A20000000000000000000018 /* RememberedPair.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RememberedPair.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000015 /* Pairing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pairing.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* RemoteInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteInput.swift; sourceTree = "<group>"; };
+		A2000000000000000000001B /* RemoteCursor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteCursor.swift; sourceTree = "<group>"; };
+		A20000000000000000000001 /* ScreenBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenBridgeApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* AppMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMode.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* ScreenBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreenBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000005 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		A20000000000000000000006 /* DisplayScalingMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayScalingMode.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* CaptureDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureDisplay.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* ScreenCaptureController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureController.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* SampleBufferRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleBufferRenderer.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* PictureProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureProcessor.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* SampleBufferDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleBufferDisplayView.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* DisplayWindowPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayWindowPresenter.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* ReceiverPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiverPreviewView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001A /* ViewerWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewerWorkspace.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* DiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryService.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* ScreenBridge */,
+				A40000000000000000000004 /* Products */,
+				A20000000000000000000005 /* README.md */,
+				A2000000000000000000001C /* LICENSE */,
+				A2000000000000000000001D /* Signing.xcconfig */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* ScreenBridge */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000003 /* App */,
+				A40000000000000000000005 /* Capture */,
+				A40000000000000000000006 /* Display */,
+				A40000000000000000000007 /* Receiver */,
+				A40000000000000000000008 /* Network */,
+				A20000000000000000000017 /* Assets.xcassets */,
+				A20000000000000000000014 /* Info.plist */,
+			);
+			path = ScreenBridge;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* ScreenBridgeApp.swift */,
+				A20000000000000000000002 /* ContentView.swift */,
+				A20000000000000000000003 /* AppMode.swift */,
+				A20000000000000000000006 /* DisplayScalingMode.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000004 /* ScreenBridge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000005 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000007 /* CaptureDisplay.swift */,
+				A20000000000000000000008 /* ScreenCaptureController.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000006 /* Display */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000009 /* SampleBufferRenderer.swift */,
+				A20000000000000000000019 /* PictureProcessor.swift */,
+				A20000000000000000000010 /* SampleBufferDisplayView.swift */,
+				A20000000000000000000011 /* DisplayWindowPresenter.swift */,
+			);
+			path = Display;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000007 /* Receiver */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000012 /* ReceiverPreviewView.swift */,
+				A2000000000000000000001A /* ViewerWorkspace.swift */,
+			);
+			path = Receiver;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000008 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000013 /* DiscoveryService.swift */,
+				A20000000000000000000015 /* Pairing.swift */,
+				A20000000000000000000018 /* RememberedPair.swift */,
+				A20000000000000000000016 /* RemoteInput.swift */,
+				A2000000000000000000001B /* RemoteCursor.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* ScreenBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000002 /* Build configuration list for PBXNativeTarget "ScreenBridge" */;
+			buildPhases = (
+				A60000000000000000000001 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A70000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScreenBridge;
+			productName = ScreenBridge;
+			productReference = A20000000000000000000004 /* ScreenBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A80000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = A90000000000000000000001 /* Build configuration list for PBXProject "ScreenBridge" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000000000000000000001;
+			productRefGroup = A40000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* ScreenBridge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000014 /* Assets.xcassets in Resources */,
+				A10000000000000000000019 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000003 /* AppMode.swift in Sources */,
+				A10000000000000000000007 /* SampleBufferRenderer.swift in Sources */,
+				A10000000000000000000016 /* PictureProcessor.swift in Sources */,
+				A10000000000000000000006 /* ScreenCaptureController.swift in Sources */,
+				A10000000000000000000002 /* ContentView.swift in Sources */,
+				A10000000000000000000005 /* CaptureDisplay.swift in Sources */,
+				A10000000000000000000009 /* DisplayWindowPresenter.swift in Sources */,
+				A10000000000000000000004 /* DisplayScalingMode.swift in Sources */,
+				A10000000000000000000010 /* ReceiverPreviewView.swift in Sources */,
+				A10000000000000000000017 /* ViewerWorkspace.swift in Sources */,
+				A10000000000000000000011 /* DiscoveryService.swift in Sources */,
+				A10000000000000000000012 /* Pairing.swift in Sources */,
+				A10000000000000000000015 /* RememberedPair.swift in Sources */,
+				A10000000000000000000013 /* RemoteInput.swift in Sources */,
+				A10000000000000000000018 /* RemoteCursor.swift in Sources */,
+				A10000000000000000000008 /* SampleBufferDisplayView.swift in Sources */,
+				A10000000000000000000001 /* ScreenBridgeApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B10000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B10000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B20000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A2000000000000000000001D /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 13;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ScreenBridge/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.2.11;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dejanmancic.ScreenBridge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B20000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A2000000000000000000001D /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 13;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ScreenBridge/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.2.11;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dejanmancic.ScreenBridge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000000000000000000001 /* Build configuration list for PBXProject "ScreenBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10000000000000000000001 /* Debug */,
+				B10000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000002 /* Build configuration list for PBXNativeTarget "ScreenBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B20000000000000000000001 /* Debug */,
+				B20000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A80000000000000000000001 /* Project object */;
+}

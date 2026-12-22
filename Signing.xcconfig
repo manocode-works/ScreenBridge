@@ -1,0 +1,2 @@
+// Optional private team override for developers using Xcode.
+#include? "Local.xcconfig"
